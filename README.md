@@ -1,172 +1,109 @@
-<h1><samp>PS C:\Users\Public&gt; .\MUNEEB.ps1</samp></h1>
-
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-<tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        Loading identity profile...<br>
-        Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: MUNEEB<br>
-        Mode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: Applied AI Developer<br>
-        Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: building from dataset -&gt; model -&gt; evaluation -&gt; product&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      </samp>
-    </td>
-  </tr>
-</table>
-
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-<tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        PS C:\Users\MUNEEB&gt; whoami<br>
-        Applied AI Developer<br><br>
-        PS C:\Users\MUNEEB&gt; Get-Location<br>
-        Islamabad, Pakistan<br><br>
-        PS C:\Users\MUNEEB&gt; Get-Mission<br>
-        Build AI systems from dataset -&gt; model -&gt; evaluation -&gt; product.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      </samp>
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://muneeb-anjum.web.app/"><samp><b>PS&gt; Start-Portfolio&nbsp;</b></samp></a>
-    </td>
-    <td align="center">
-      <a href="https://linkedin.com/in/muneebanjum335"><samp><b>PS&gt; Connect-LinkedIn</b></samp></a>
-    </td>
-    <td align="center">
-      <a href="mailto:muneeb.anjum0@gmail.com"><samp><b>&nbsp;&nbsp;&nbsp;PS&gt; Send-Mail&nbsp;&nbsp;&nbsp;&nbsp;</b></samp></a>
-    </td>
-  </tr>
-</table>
+
+<sub>◼ &nbsp; M U N E E B &nbsp; A N J U M &nbsp; / &nbsp; 0 1</sub>
+
+# BUILD THE DATA.<br>TEST THE MODEL.<br>SHIP THE SYSTEM.
+
+**APPLIED AI DEVELOPER** &nbsp; / &nbsp; ISLAMABAD, PAKISTAN
+
+<samp>dataset → model → evaluation → product</samp>
+
+<br>
+
+[ **PORTFOLIO ↗** ](https://muneeb-anjum.web.app/) &nbsp;&nbsp; / &nbsp;&nbsp; [ **LINKEDIN ↗** ](https://linkedin.com/in/muneebanjum335) &nbsp;&nbsp; / &nbsp;&nbsp; [ **EMAIL ↗** ](mailto:muneeb.anjum0@gmail.com)
+
 </div>
 
-<h1><samp>PS&gt; Get-Profile</samp></h1>
+---
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
+<sub>01 / THE APPROACH</sub>
+
+## Ideas are easy.<br>Making them useful is the work.
+
+I build AI systems across the whole path: shaping datasets, adapting models, measuring what breaks, and turning the result into a product people can use.
+
+<table>
 <tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        PS C:\Users\MUNEEB&gt; Get-Profile | Select-Object Focus, Output&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><br>
-        Focus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Output<br>
-        -----&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;------<br>
-        Dataset engineering&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;clean training and evaluation data<br>
-        Fine-tuning&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LoRA / QLoRA adapters with gates<br>
-        Retrieval&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RAG, embeddings, pgvector<br>
-        Local inference&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Qwen, Ollama, llama.cpp, GGUF<br>
-        Product engineering&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;APIs, dashboards, auth, automation<br>
-        Systems fundamentals&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C++, OpenGL, Java, algorithms
-      </samp>
-    </td>
-  </tr>
+<td width="33%" valign="top"><strong>01 &nbsp; DATA</strong><br><br>Build the foundation.<br><sub>Training data · evaluation sets · failure cases</sub></td>
+<td width="33%" valign="top"><strong>02 &nbsp; MODEL</strong><br><br>Make intelligence practical.<br><sub>Fine-tuning · retrieval · local inference</sub></td>
+<td width="33%" valign="top"><strong>03 &nbsp; PRODUCT</strong><br><br>Put it to work.<br><sub>APIs · interfaces · automation</sub></td>
+</tr>
 </table>
 
-<h1><samp>PS&gt; Get-LatestPush</samp></h1>
+<br>
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-<tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        PS C:\Users\MUNEEB&gt; Get-Repositories |<br>
-        &gt;&gt; Where-Object Name -ne "muneeb-anjum0" |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
-        &gt;&gt; Sort-Object PushedAt -Descending |<br>
-        &gt;&gt; Select-Object -First 3
-      </samp>
-    </td>
-  </tr>
-</table>
+<sub>02 / SELECTED WORK</sub>
+
+## Built to do something.
+
+**[DRIFT ↗](https://github.com/muneeb-anjum0/Drift)** &nbsp; / &nbsp; <code>AI</code> <code>PRODUCT</code> <code>PYTHON</code>  
+Detects requirement drift in client messages and turns scope changes into reviewable project decisions.
+
+**[HISABKITAB ↗](https://github.com/muneeb-anjum0/hisabKitab)** &nbsp; / &nbsp; <code>PERSONAL FINANCE</code> <code>JAVASCRIPT</code>  
+A comic-styled personal and household ledger built to give every rupee a job.
+
+**[SORTING VISUALIZER ↗](https://github.com/muneeb-anjum0/SortingVisualizer)** &nbsp; / &nbsp; <code>ALGORITHMS</code> <code>VISUALIZATION</code>  
+An exploration of sorting algorithms in motion.
+
+<br>
+
+<sub>03 / THE TOOLKIT</sub>
+
+## From experiments to interfaces.
+
+| | |
+|:--|:--|
+| **MODEL & DATA** | PyTorch · Hugging Face · Qwen · LoRA / QLoRA · RAG · pgvector |
+| **INFERENCE** | Ollama · llama.cpp · GGUF · local-first model routing |
+| **PRODUCT** | React · Next.js · TypeScript · FastAPI · Flask · Go · Gin |
+| **STORAGE** | PostgreSQL · MongoDB · Firestore · Redis · SQLite |
+| **QUALITY** | Playwright · pytest · Vitest · evaluation gates · CI |
+| **SYSTEMS** | C++ · OpenGL · Dear ImGui · Java |
+
+<br>
+
+<sub>04 / FIELD NOTES</sub>
+
+## The rules are simple.
+
+<samp>
+01 &nbsp; Build the dataset before trusting the model.<br>
+02 &nbsp; Measure failure cases, not vibes.<br>
+03 &nbsp; Keep inference replaceable.<br>
+04 &nbsp; Protect credentials and user data by default.<br>
+05 &nbsp; Ship the smallest useful system.
+</samp>
+
+<br>
+
+<details>
+<summary><strong>05 / LATEST PUSHES &nbsp; ↘</strong> &nbsp; <sub>automatically updated</sub></summary>
+<br>
 
 <!-- latest-projects:start -->
 ### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" bgcolor="#e4f2ff"><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;hisabKitab&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
 A comic-styled personal and household ledger for giving every rupee a job.
-
-<kbd><b>Language: JavaScript</b></kbd> <kbd><b>Commits: 180</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-11-29</b></kbd>
 
 ### [personal-error-101](https://github.com/muneeb-anjum0/personal-error-101)
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" bgcolor="#e4f2ff"><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;personal&#8209;error&#8209;101&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
 Recently updated project repository.
-
-<kbd><b>Language: TypeScript</b></kbd> <kbd><b>Commits: 34</b></kbd> <kbd><b>PRs: 77</b></kbd> <kbd><b>Last pushed: 2026-11-26</b></kbd>
 
 ### [Drift](https://github.com/muneeb-anjum0/Drift)
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" bgcolor="#e4f2ff"><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;Drift&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
 Drift detects requirement drift from client messages and turns scope changes into reviewable project decisions.
-
-<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 255</b></kbd> <kbd><b>PRs: 32</b></kbd> <kbd><b>Last pushed: 2026-11-23</b></kbd>
 <!-- latest-projects:end -->
 
-<h1><samp>PS&gt; Get-Stack</samp></h1>
+</details>
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-<tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        PS C:\Users\MUNEEB&gt; Get-Stack -Grouped<br><br>
-        AI/Data&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PyTorch, Hugging Face, Qwen, LoRA, QLoRA, RAG, pgvector&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
-        Inference&nbsp;&nbsp;&nbsp;&nbsp;Ollama, llama.cpp, GGUF, local-first model routing<br>
-        Web/API&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;React, Next.js, TypeScript, FastAPI, Flask, Go, Gin<br>
-        Storage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;PostgreSQL, MongoDB, Firestore, Redis, SQLite<br>
-        Quality&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Playwright, pytest, Vitest, evaluation gates, CI checks<br>
-        Native&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C++, OpenGL, Dear ImGui, Java
-      </samp>
-    </td>
-  </tr>
-</table>
+---
 
-<h1><samp>PS&gt; Get-Rules</samp></h1>
+<div align="center">
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-<tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        PS C:\Users\MUNEEB&gt; Get-Rules<br><br>
-        [1] Build the dataset before trusting the model.<br>
-        [2] Measure failure cases, not vibes.<br>
-        [3] Keep inference replaceable.<br>
-        [4] Protect credentials and user data by default.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>
-        [5] Ship the smallest useful system.
-      </samp>
-    </td>
-  </tr>
-</table>
+<sub>END OF FILE &nbsp; / &nbsp; ALWAYS IN PROGRESS</sub>
 
-<h1><samp>PS&gt; Get-ContributionActivity</samp></h1>
+### LET'S MAKE SOMETHING USEFUL.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=muneeb-anjum0&amp;custom_title=Contribution%20Activity&amp;hide_border=true&amp;bg_color=012456&amp;color=d7e9ff&amp;line=8bd5ff&amp;point=ffffff&amp;area=true&amp;area_color=0b63ce">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=muneeb-anjum0&amp;custom_title=Contribution%20Activity&amp;hide_border=true&amp;bg_color=00000000&amp;color=012456&amp;line=0b63ce&amp;point=012456&amp;area=true&amp;area_color=8bd5ff">
-  <img alt="Contribution activity graph for muneeb-anjum0" src="https://github-readme-activity-graph.vercel.app/graph?username=muneeb-anjum0&amp;custom_title=Contribution%20Activity&amp;hide_border=true&amp;bg_color=00000000&amp;color=012456&amp;line=0b63ce&amp;point=012456&amp;area=true&amp;area_color=8bd5ff" width="100%">
-</picture>
+[ **GET IN TOUCH ↗** ](mailto:muneeb.anjum0@gmail.com)
 
-<table width="100%" bgcolor="#012456" cellpadding="8" cellspacing="2">
-<tr>
-    <td width="100%" bgcolor="#e4f2ff">
-      <samp>
-        PS C:\Users\MUNEEB&gt; exit<br>
-        build the data; test the model; ship the system&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      </samp>
-    </td>
-  </tr>
-</table>
+</div>
