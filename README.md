@@ -74,7 +74,9 @@ An exploration of sorting algorithms in motion.
 05 &nbsp; Ship the smallest useful system.
 </samp>
 
-<br>
+<br><hr>
+
+
 
 <details>
 <summary><strong>05 / LATEST PUSHES &nbsp; ↘</strong> &nbsp; <sub>automatically updated</sub></summary>
@@ -94,9 +96,19 @@ Recently updated project repository.
 Drift detects requirement drift from client messages and turns scope changes into reviewable project decisions.
 <!-- latest-projects:end -->
 
-</details>
+</details><hr>
+
+<sub>06 / ACTIVITY</sub>
+
+## The work, in motion.
+
+<img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=muneeb-anjum0&amp;show_icons=true&amp;bg_color=0d1117&amp;title_color=a3e635&amp;text_color=c9d1d9&amp;icon_color=a3e635&amp;border_color=30363d" width="100%">
+
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=muneeb-anjum0&amp;background=0D1117&amp;border=30363D&amp;ring=A3E635&amp;fire=A3E635&amp;currStreakLabel=A3E635&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=C9D1D9&amp;dates=8B949E" width="100%">
 
 ---
+
+
 
 <div align="center">
 
