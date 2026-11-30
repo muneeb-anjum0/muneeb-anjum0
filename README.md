@@ -24,9 +24,9 @@ I build AI systems across the whole path: shaping datasets, adapting models, mea
 
 <table>
 <tr>
-<td width="33%" valign="top"><strong>01 &nbsp; DATA</strong><br><br>Build the foundation.<br><sub>Training data · evaluation sets · failure cases</sub></td>
-<td width="33%" valign="top"><strong>02 &nbsp; MODEL</strong><br><br>Make intelligence practical.<br><sub>Fine-tuning · retrieval · local inference</sub></td>
-<td width="33%" valign="top"><strong>03 &nbsp; PRODUCT</strong><br><br>Put it to work.<br><sub>APIs · interfaces · automation</sub></td>
+<td width="33%" valign="top"><strong>🪻 &nbsp; 01 &nbsp; DATA</strong><br><br>Build the foundation.<br><sub>Training data · evaluation sets · failure cases</sub></td>
+<td width="33%" valign="top"><strong>🩵 &nbsp; 02 &nbsp; MODEL</strong><br><br>Make intelligence practical.<br><sub>Fine-tuning · retrieval · local inference</sub></td>
+<td width="33%" valign="top"><strong>🌱 &nbsp; 03 &nbsp; PRODUCT</strong><br><br>Put it to work.<br><sub>APIs · interfaces · automation</sub></td>
 </tr>
 </table>
 
@@ -36,13 +36,13 @@ I build AI systems across the whole path: shaping datasets, adapting models, mea
 
 ## Built to do something.
 
-**[DRIFT ↗](https://github.com/muneeb-anjum0/Drift)** &nbsp; / &nbsp; <code>AI</code> <code>PRODUCT</code> <code>PYTHON</code>  
+**[DRIFT ↗](https://github.com/muneeb-anjum0/Drift)** &nbsp; / &nbsp; <code>🪻 AI</code> <code>🩵 PRODUCT</code> <code>🌱 PYTHON</code>  
 Detects requirement drift in client messages and turns scope changes into reviewable project decisions.
 
-**[HISABKITAB ↗](https://github.com/muneeb-anjum0/hisabKitab)** &nbsp; / &nbsp; <code>PERSONAL FINANCE</code> <code>JAVASCRIPT</code>  
+**[HISABKITAB ↗](https://github.com/muneeb-anjum0/hisabKitab)** &nbsp; / &nbsp; <code>🩷 PERSONAL FINANCE</code> <code>🌱 JAVASCRIPT</code>  
 A comic-styled personal and household ledger built to give every rupee a job.
 
-**[SORTING VISUALIZER ↗](https://github.com/muneeb-anjum0/SortingVisualizer)** &nbsp; / &nbsp; <code>ALGORITHMS</code> <code>VISUALIZATION</code>  
+**[SORTING VISUALIZER ↗](https://github.com/muneeb-anjum0/SortingVisualizer)** &nbsp; / &nbsp; <code>🪻 ALGORITHMS</code> <code>🩵 VISUALIZATION</code>  
 An exploration of sorting algorithms in motion.
 
 <br>
