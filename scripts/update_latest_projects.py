@@ -58,9 +58,9 @@ def command_panel(command: str, target_length: int) -> str:
     command_text = command.replace("-", "&#8209;")
     return "\n".join(
         [
-            "<table width=\"100%\" bgcolor=\"#012456\" cellpadding=\"8\" cellspacing=\"2\">",
+            "<table width=\"100%\"  cellpadding=\"8\" cellspacing=\"2\">",
             "  <tr>",
-            f"    <td width=\"100%\" bgcolor=\"#e4f2ff\"><samp>{prompt}{command_text}{spacer}</samp></td>",
+            f"    <td width=\"100%\" ><samp>{prompt}{command_text}{spacer}</samp></td>",
             "  </tr>",
             "</table>",
         ]
