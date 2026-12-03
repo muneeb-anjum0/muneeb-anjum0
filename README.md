@@ -83,6 +83,18 @@ An exploration of sorting algorithms in motion.
 <br>
 
 <!-- latest-projects:start -->
+### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
+
+<table width="100%"  cellpadding="8" cellspacing="2">
+  <tr>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;hisabKitab&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+  </tr>
+</table>
+
+A comic-styled personal and household ledger for giving every rupee a job.
+
+<kbd><b>Language: JavaScript</b></kbd> <kbd><b>Commits: 182</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-02</b></kbd>
+
 ### [ClassWire-Analytics-Pipeline](https://github.com/muneeb-anjum0/ClassWire-Analytics-Pipeline)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
@@ -106,18 +118,6 @@ Recently updated project repository.
 SZABIST Islamabad timetable and ZABDESK schedule search for classes, courses, sections, faculty availability, and clash-aware planning.
 
 <kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 187</b></kbd> <kbd><b>PRs: 101</b></kbd> <kbd><b>Last pushed: 2026-11-30</b></kbd>
-
-### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
-
-<table width="100%"  cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;hisabKitab&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
-A comic-styled personal and household ledger for giving every rupee a job.
-
-<kbd><b>Language: JavaScript</b></kbd> <kbd><b>Commits: 180</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-11-29</b></kbd>
 <!-- latest-projects:end -->
 
 </details><hr>
