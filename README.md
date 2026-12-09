@@ -93,7 +93,7 @@ An exploration of sorting algorithms in motion.
 
 Self-hosted distributed storage engine in Rust pooling spare disk space across machines with chunking, dedup, encryption, and replica repair.
 
-<kbd><b>Language: Rust</b></kbd> <kbd><b>Commits: 2</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-07</b></kbd>
+<kbd><b>Language: Rust</b></kbd> <kbd><b>Commits: 6</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-08</b></kbd>
 
 ### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
 
