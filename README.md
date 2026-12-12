@@ -93,7 +93,7 @@ An exploration of sorting algorithms in motion.
 
 Recently updated project repository.
 
-<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 26</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-11</b></kbd>
+<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 35</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-12</b></kbd>
 
 ### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
 
