@@ -91,9 +91,9 @@ An exploration of sorting algorithms in motion.
   </tr>
 </table>
 
-Recently updated project repository.
+Run local LLM experiments with GGUF models. Compare answers across prompt variations and keep the settings, responses and results for each run.
 
-<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 35</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-12</b></kbd>
+<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 47</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-13</b></kbd>
 
 ### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
 
