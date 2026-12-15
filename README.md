@@ -83,41 +83,41 @@ An exploration of sorting algorithms in motion.
 <br>
 
 <!-- latest-projects:start -->
-### [MindTrace](https://github.com/muneeb-anjum0/MindTrace)
+### [Legacy-Portfolio](https://github.com/muneeb-anjum0/Legacy-Portfolio)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
   <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;MindTrace&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;Legacy&#8209;Portfolio&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
   </tr>
 </table>
 
-Run local LLM experiments with GGUF models. Compare answers across prompt variations and keep the settings, responses and results for each run.
+Recently updated project repository.
 
-<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 47</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-13</b></kbd>
+<kbd><b>Language: TypeScript</b></kbd> <kbd><b>Commits: 83</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-14</b></kbd>
 
-### [hisabKitab](https://github.com/muneeb-anjum0/hisabKitab)
+### [Path-Finder](https://github.com/muneeb-anjum0/Path-Finder)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
   <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;hisabKitab&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;Path&#8209;Finder&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
   </tr>
 </table>
 
-Comic-styled Android money manager for everyday life in Pakistan. Every rupee has a job.
+Maze Runner - Interactive C++ app to generate mazes and visualize pathfinding (DFS, BFS, Dijkstra, A*).
 
-<kbd><b>Language: JavaScript</b></kbd> <kbd><b>Commits: 189</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-11</b></kbd>
+<kbd><b>Language: C++</b></kbd> <kbd><b>Commits: 10</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-14</b></kbd>
 
-### [ClassWire-Analytics-Pipeline](https://github.com/muneeb-anjum0/ClassWire-Analytics-Pipeline)
+### [MatchThree](https://github.com/muneeb-anjum0/MatchThree)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
   <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;ClassWire&#8209;Analytics&#8209;Pipeline&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;MatchThree&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
   </tr>
 </table>
 
-University timetable analytics pipeline with PostgreSQL, dbt, Airflow, and Streamlit. Versioned ingestion, data quality checks, source-backed local AI repairs, room utilization, and faculty conflict analysis.
+Dive into a vibrant Match-3 puzzle adventure crafted in modern C++ with SFML. Enjoy addictive gameplay, charming pixel art, lively 8-bit music, and multiple game modes—all wrapped in a sleek, user-friendly interface. Perfect for players and developers alike! Download, play, or explore the code behind the fun!.
 
-<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 13</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-11</b></kbd>
+<kbd><b>Language: C++</b></kbd> <kbd><b>Commits: 5</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-14</b></kbd>
 <!-- latest-projects:end -->
 
 </details><hr>
