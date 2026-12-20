@@ -36,6 +36,9 @@ I build AI systems across the whole path: shaping datasets, adapting models, mea
 
 ## Built to do something.
 
+**[VANTAGE ↗](https://github.com/muneeb-anjum0/vantage)** &nbsp; / &nbsp; <code>LOCAL AI</code> <code>SEMANTIC SEARCH</code>  
+A self-hosted news and research dashboard that searches local collections and builds cited briefs on an NVIDIA laptop.
+
 **[DRIFT ↗](https://github.com/muneeb-anjum0/Drift)** &nbsp; / &nbsp; <code>AI</code> <code>PRODUCT</code> <code>PYTHON</code>  
 Detects requirement drift in client messages and turns scope changes into reviewable project decisions.
 
