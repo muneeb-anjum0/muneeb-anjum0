@@ -86,6 +86,30 @@ An exploration of sorting algorithms in motion.
 <br>
 
 <!-- latest-projects:start -->
+### [meshDrive](https://github.com/muneeb-anjum0/meshDrive)
+
+<table width="100%"  cellpadding="8" cellspacing="2">
+  <tr>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;meshDrive&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+  </tr>
+</table>
+
+A self-hosted distributed storage engine built in Rust, featuring content-addressed deduplication, capacity-aware replication, transactional reservations, fault-tolerant retrieval and crash-consistent metadata.
+
+<kbd><b>Language: Rust</b></kbd> <kbd><b>Commits: 9</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-26</b></kbd>
+
+### [ClassWire-SZABIST-ISB](https://github.com/muneeb-anjum0/ClassWire-SZABIST-ISB)
+
+<table width="100%"  cellpadding="8" cellspacing="2">
+  <tr>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;ClassWire&#8209;SZABIST&#8209;ISB&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+  </tr>
+</table>
+
+SZABIST Islamabad timetable and ZABDESK schedule search for classes, courses, sections, faculty availability, and clash-aware planning.
+
+<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 188</b></kbd> <kbd><b>PRs: 102</b></kbd> <kbd><b>Last pushed: 2026-12-26</b></kbd>
+
 ### [pixel-chat](https://github.com/muneeb-anjum0/pixel-chat)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
@@ -96,31 +120,7 @@ An exploration of sorting algorithms in motion.
 
 Cozy pixel-themed local AI chat UI supporting both GGUF (llama.cpp/Docker) and safetensors (transformers) with dynamic GPU/RAM tuning and a manual hardware & Docker scanner.
 
-<kbd><b>Language: HTML</b></kbd> <kbd><b>Commits: 1</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-26</b></kbd>
-
-### [Battery-Health-App](https://github.com/muneeb-anjum0/Battery-Health-App)
-
-<table width="100%"  cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;Battery&#8209;Health&#8209;App&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
-Zero-install Windows battery health dashboard that silently runs powercfg /batteryreport and opens a local pixelated HTML report with wear stats, charts, and collapsible logs.
-
-<kbd><b>Language: HTML</b></kbd> <kbd><b>Commits: 5</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-23</b></kbd>
-
-### [meshDrive](https://github.com/muneeb-anjum0/meshDrive)
-
-<table width="100%"  cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;meshDrive&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
-Self-hosted distributed storage engine in Rust pooling spare disk space across machines with chunking, dedup, encryption, and replica repair.
-
-<kbd><b>Language: Rust</b></kbd> <kbd><b>Commits: 8</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-21</b></kbd>
+<kbd><b>Language: HTML</b></kbd> <kbd><b>Commits: 2</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-26</b></kbd>
 <!-- latest-projects:end -->
 
 </details><hr>
