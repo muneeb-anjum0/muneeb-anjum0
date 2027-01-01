@@ -86,6 +86,18 @@ An exploration of sorting algorithms in motion.
 <br>
 
 <!-- latest-projects:start -->
+### [Gpa-Tracker](https://github.com/muneeb-anjum0/Gpa-Tracker)
+
+<table width="100%"  cellpadding="8" cellspacing="2">
+  <tr>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;Gpa&#8209;Tracker&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+  </tr>
+</table>
+
+Minimal Firebase-powered GPA tracker with email/password auth, manual Firestore saves, semester analytics, and a clean dock-based interface.
+
+<kbd><b>Language: JavaScript</b></kbd> <kbd><b>Commits: 30</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2027-01-01</b></kbd>
+
 ### [texel](https://github.com/muneeb-anjum0/texel)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
@@ -109,18 +121,6 @@ A pixel art wallpaper studio with a searchable gallery, custom PNG exports, and 
 A self-hosted distributed storage engine built in Rust, featuring content-addressed deduplication, capacity-aware replication, transactional reservations, fault-tolerant retrieval and crash-consistent metadata.
 
 <kbd><b>Language: Rust</b></kbd> <kbd><b>Commits: 21</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-30</b></kbd>
-
-### [pixel-chat](https://github.com/muneeb-anjum0/pixel-chat)
-
-<table width="100%"  cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;pixel&#8209;chat&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
-Cozy pixel-themed local AI chat UI supporting both GGUF (llama.cpp/Docker) and safetensors (transformers) with dynamic GPU/RAM tuning and a manual hardware & Docker scanner.
-
-<kbd><b>Language: HTML</b></kbd> <kbd><b>Commits: 3</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-28</b></kbd>
 <!-- latest-projects:end -->
 
 </details><hr>
