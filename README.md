@@ -86,6 +86,18 @@ An exploration of sorting algorithms in motion.
 <br>
 
 <!-- latest-projects:start -->
+### [texel](https://github.com/muneeb-anjum0/texel)
+
+<table width="100%"  cellpadding="8" cellspacing="2">
+  <tr>
+    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;texel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
+  </tr>
+</table>
+
+A pixel art wallpaper studio with a searchable gallery, custom PNG exports, and a browser-based photo pixelizer.
+
+<kbd><b>Language: TypeScript</b></kbd> <kbd><b>Commits: 2</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-31</b></kbd>
+
 ### [meshDrive](https://github.com/muneeb-anjum0/meshDrive)
 
 <table width="100%"  cellpadding="8" cellspacing="2">
@@ -109,18 +121,6 @@ A self-hosted distributed storage engine built in Rust, featuring content-addres
 Cozy pixel-themed local AI chat UI supporting both GGUF (llama.cpp/Docker) and safetensors (transformers) with dynamic GPU/RAM tuning and a manual hardware & Docker scanner.
 
 <kbd><b>Language: HTML</b></kbd> <kbd><b>Commits: 3</b></kbd> <kbd><b>PRs: 0</b></kbd> <kbd><b>Last pushed: 2026-12-28</b></kbd>
-
-### [ClassWire-SZABIST-ISB](https://github.com/muneeb-anjum0/ClassWire-SZABIST-ISB)
-
-<table width="100%"  cellpadding="8" cellspacing="2">
-  <tr>
-    <td width="100%" ><samp>PS&nbsp;C:\Users\MUNEEB&gt;&nbsp;Open&#8209;ClassWire&#8209;SZABIST&#8209;ISB&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></td>
-  </tr>
-</table>
-
-SZABIST Islamabad timetable and ZABDESK schedule search for classes, courses, sections, faculty availability, and clash-aware planning.
-
-<kbd><b>Language: Python</b></kbd> <kbd><b>Commits: 188</b></kbd> <kbd><b>PRs: 102</b></kbd> <kbd><b>Last pushed: 2026-12-26</b></kbd>
 <!-- latest-projects:end -->
 
 </details><hr>
